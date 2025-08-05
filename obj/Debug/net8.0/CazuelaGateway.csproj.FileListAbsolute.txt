@@ -44,3 +44,4 @@ C:\Users\HP\Documents\JOB\PRUEBA GENESIS\CazuelaGateway\CazuelaGateway\obj\Debug
 C:\Users\HP\Documents\JOB\PRUEBA GENESIS\CazuelaGateway\CazuelaGateway\obj\Debug\net8.0\CazuelaGateway.pdb
 C:\Users\HP\Documents\JOB\PRUEBA GENESIS\CazuelaGateway\CazuelaGateway\obj\Debug\net8.0\CazuelaGateway.genruntimeconfig.cache
 C:\Users\HP\Documents\JOB\PRUEBA GENESIS\CazuelaGateway\CazuelaGateway\obj\Debug\net8.0\ref\CazuelaGateway.dll
+C:\Users\HP\Documents\JOB\PRUEBA GENESIS\CazuelaGateway\CazuelaGateway\obj\Debug\net8.0\CazuelaGateway.sourcelink.json

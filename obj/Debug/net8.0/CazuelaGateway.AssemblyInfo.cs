@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CazuelaGateway")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+308b945c44fab5daa3ea388c275536d4bc4943c7")]
 [assembly: System.Reflection.AssemblyProductAttribute("CazuelaGateway")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CazuelaGateway")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

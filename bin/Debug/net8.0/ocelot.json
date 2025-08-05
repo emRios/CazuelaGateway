@@ -6,7 +6,7 @@
       "DownstreamHostAndPorts": [
         {
           "Host": "localhost",
-          "Port": 14679
+          "Port": 5116
         }
       ],
       "UpstreamPathTemplate": "/login",
@@ -18,14 +18,95 @@
       "DownstreamHostAndPorts": [
         {
           "Host": "localhost",
-          "Port": 41024
+          "Port": 5181
         }
       ],
       "UpstreamPathTemplate": "/personalizar/opciones",
       "UpstreamHttpMethod": [ "GET" ]
+    },
+    {
+      "DownstreamPathTemplate": "/inventario",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 5226
+        }
+      ],
+      "UpstreamPathTemplate": "/inventario",
+      "UpstreamHttpMethod": [ "GET" ]
+    },
+    {
+      "DownstreamPathTemplate": "/pedidos",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 5069
+        }
+      ],
+      "UpstreamPathTemplate": "/pedidos",
+      "UpstreamHttpMethod": [ "POST" ]
     }
   ],
   "GlobalConfiguration": {
     "BaseUrl": "http://localhost:9000"
   }
 }
+
+
+//{
+//  "Routes": [
+//    {
+//      "DownstreamPathTemplate": "/login",
+//      "DownstreamScheme": "http",
+//      "DownstreamHostAndPorts": [
+//        {
+//          "Host": "localhost",
+//          "Port": 14679
+//        }
+//      ],
+//      "UpstreamPathTemplate": "/login",
+//      "UpstreamHttpMethod": [ "POST" ]
+//    },
+//    {
+//      "DownstreamPathTemplate": "/personalizar/opciones",
+//      "DownstreamScheme": "http",
+//      "DownstreamHostAndPorts": [
+//        {
+//          "Host": "localhost",
+//          "Port": 41024
+//        }
+//      ],
+//      "UpstreamPathTemplate": "/personalizar/opciones",
+//      "UpstreamHttpMethod": [ "GET" ]
+//    },
+//    {
+//      "DownstreamPathTemplate": "/inventario",
+//      "DownstreamScheme": "http",
+//      "DownstreamHostAndPorts": [
+//        {
+//          "Host": "localhost",
+//          "Port": 5226
+//        }
+//      ],
+//      "UpstreamPathTemplate": "/inventario",
+//      "UpstreamHttpMethod": [ "GET" ]
+//    },
+//    {
+//      "DownstreamPathTemplate": "/pedidos",
+//      "DownstreamScheme": "http",
+//      "DownstreamHostAndPorts": [
+//        {
+//          "Host": "localhost",
+//          "Port": 5069
+//        } 
+//      ],
+//      "UpstreamPathTemplate": "/pedidos",
+//      "UpstreamHttpMethod": [ "POST" ]
+//    }
+//  ],
+//  "GlobalConfiguration": {
+//    "BaseUrl": "http://localhost:9000"
+//  }
+//}
